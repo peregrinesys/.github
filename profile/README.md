@@ -7,7 +7,7 @@
 
 <h1 align="center">PEREGRINE</h1>
 
-<p align="center">A student technology team turning curiosity into engineering.<br>
+<p align="center">A technology team turning curiosity into engineering.<br>
 <b>We research. We design. We build.</b></p>
 
 <p align="center">
@@ -19,13 +19,12 @@
 ---
 
 ### Who we are
-Peregrine is a student technology team founded on September 6, 2026. We turn ideas into working prototypes
+Peregrine is a technology team founded on September 6, 2026. We turn ideas into working prototypes
 and put them to the test in technology competitions, starting with TEKNOFEST.
 
 We take our name from the peregrine falcon, the fastest animal on Earth: moving fast without losing control.
 
 ### Join us
 Open to anyone who wants to build, keeps learning and believes in teamwork.
-**peregrine.rnd@gmail.com**
 
 <sub>Founded · 06.09.2026</sub>
